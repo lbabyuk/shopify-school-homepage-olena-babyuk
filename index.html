@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Nike is your trusted online store for fashion. Free shipping, secure checkout, and 24/7 support."
+    />
+    <meta name="keywords" content="online store, e-commerce, nike, shoes" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/queries.css" />
+
+    <script type="module" src="js/modal.js" defer></script>
+    <script type="module" src="js/sliders.js" defer></script>
+    <script type="module" src="js/faq.js" defer></script>
+    <script type="module" src="js/form.js" defer></script>
+    <script type="module" src="js/footer.js" defer></script>
+
+    <title>Stellar Soft</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- HEADER -->
+      <header class="header">
+        <div class="header-left">
+          <a href="#hero" aria-label="Logo">
+            <img
+              src="images/icons/logo-icon.svg"
+              alt="Logo"
+              class="logo"
+              loading="lazy"
+            />
+          </a>
+          <button class="burger" aria-label="Open menu" type="button"></button>
+        </div>
+        <nav class="navigation">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="#products" class="nav-link" aria-label="featured"
+                >New & Featured</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="#card" class="nav-link" aria-label="men">Men</a>
+            </li>
+            <li class="nav-item">
+              <a href="#card" class="nav-link" aria-label="women">Women</a>
+            </li>
+            <li class="nav-item">
+              <a href="#card" class="nav-link" aria-label="kids">Kids</a>
+            </li>
+          </ul>
+        </nav>
+
+        <a href="#card" class="cart-link">
+          <img
+            src="images/icons/cart-icon.svg"
+            alt="Cart"
+            class="cart-icon"
+            aria-label="shopping cart"
+            loading="lazy"
+            width="24px"
+            height="24px"
+          />
+        </a>
+      </header>
+
+      <main>
+        <!-- HERO SECTION -->
+
+        <section class="section-hero" id="hero">
+          <div class="swiper slider-hero">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="image__wrapper">
+                  <img
+                    src="images/hero/slide-one.webp"
+                    alt="nike"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="hero-content">
+                  <div class="hero-text">
+                    <h1 class="hero-title">
+                      More than just shoes — it’s a part of your story.
+                    </h1>
+                    <p class="hero-subtitle">
+                      Original sneakers from Nike and other top brands that make
+                      every step feel special.
+                    </p>
+                  </div>
+                  <button
+                    class="hero-btn"
+                    type="button"
+                    aria-label="Shop the collection"
+                  >
+                    Shop the Collection
+                  </button>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="image__wrapper">
+                  <img
+                    src="images/hero/slide-two.webp"
+                    alt="nike"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="hero-content">
+                  <div class="hero-text">
+                    <h1 class="hero-title">
+                      More than just shoes — it’s a part of your story.
+                    </h1>
+                    <p class="hero-subtitle">
+                      Original sneakers from Nike and other top brands that make
+                      every step feel special.
+                    </p>
+                  </div>
+                  <button class="hero-btn">Shop the Collection</button>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="image__wrapper">
+                  <img
+                    src="images/hero/slide-three.webp"
+                    alt="nike"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="hero-content">
+                  <div class="hero-text">
+                    <h1 class="hero-title">
+                      More than just shoes — it’s a part of your story.
+                    </h1>
+                    <p class="hero-subtitle">
+                      Original sneakers from Nike and other top brands that make
+                      every step feel special.
+                    </p>
+                  </div>
+                  <button class="hero-btn">Shop the Collection</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-pagination slider-hero-pagination"></div>
+          </div>
+        </section>
+
+        <!-- FEATURED COLLECTION SECTION -->
+        <section class="section-products" id="products">
+          <h2 class="section-title">Featured Collection</h2>
+          <div class="swiper slider-products">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="product-card">
+                  <img
+                    src="images/products/slide-1.webp"
+                    alt="product-one"
+                    loading="lazy"
+                    width="312px"
+                    height="312px"
+                  />
+                  <div class="product-info">
+                    <p class="product-name">Nike Streakfly 2</p>
+                    <p class="product-price">$300.00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="product-card">
+                  <img
+                    src="images/products/slide-2.webp"
+                    alt="product-two"
+                    loading="lazy"
+                    width="312px"
+                    height="312px"
+                  />
+                  <div class="product-info">
+                    <p class="product-name">Nike Pegasus Premium</p>
+                    <p class="product-price">$350.00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="product-card">
+                  <img
+                    src="images/products/slide-3.webp"
+                    alt="product-three"
+                    loading="lazy"
+                    width="312px"
+                    height="312px"
+                  />
+                  <div class="product-info">
+                    <p class="product-name">Nike Pegasus 41</p>
+                    <p class="product-price">$280.00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="product-card">
+                  <img
+                    src="images/products/slide-4.webp"
+                    alt="product-four"
+                    loading="lazy"
+                    width="312px"
+                    height="312px"
+                  />
+                  <div class="product-info">
+                    <p class="product-name">Nike Revolution 7</p>
+                    <p class="product-price">$440.00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="product-card">
+                  <img
+                    src="images/products/slide-1.webp"
+                    alt="product-one"
+                    loading="lazy"
+                    width="312px"
+                    height="312px"
+                  />
+                  <div class="product-info">
+                    <p class="product-name">Nike Streakfly 2</p>
+                    <p class="product-price">$300.00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="product-card">
+                  <img
+                    src="images/products/slide-2.webp"
+                    alt="product-two"
+                    loading="lazy"
+                    width="312px"
+                    height="312px"
+                  />
+                  <div class="product-info">
+                    <p class="product-name">Nike Pegasus Premium</p>
+                    <p class="product-price">$350.00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="product-card">
+                  <img
+                    src="images/products/slide-3.webp"
+                    alt="product-three"
+                    loading="lazy"
+                    width="312px"
+                    height="312px"
+                  />
+                  <div class="product-info">
+                    <p class="product-name">Nike Pegasus 41</p>
+                    <p class="product-price">$280.00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="product-card">
+                  <img
+                    src="images/products/slide-4.webp"
+                    alt="product-four"
+                    loading="lazy"
+                    width="312px"
+                    height="312px"
+                  />
+                  <div class="product-info">
+                    <p class="product-name">Nike Revolution 7</p>
+                    <p class="product-price">$440.00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        </section>
+
+        <!-- FAQ SECTION-->
+        <section class="section-faq" id="faq">
+          <div class="faq-heading">
+            <h2 class="title">Frequently asked questions</h2>
+            <p class="subtitle">
+              Answers to our most frequently asked questions are just one click
+              away.
+            </p>
+          </div>
+          <div class="faq-details" id="faq-details"></div>
+        </section>
+
+        <!--  CARD SECTION -->
+        <section class="section-card" id="card">
+          <div class="card-wrapper">
+            <div class="card-slider">
+              <div class="swiper thumbs">
+                <div class="swiper-wrapper">
+                  <div
+                    class="swiper-slide"
+                    data-color="black"
+                    data-price="280"
+                    data-main="images/card/black/image-6.webp"
+                  >
+                    <img
+                      src="images/card/black/image-6.webp"
+                      alt="black shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="black"
+                    data-price="280"
+                    data-main="images/card/black/image-10.webp"
+                  >
+                    <img
+                      src="images/card/black/image-10.webp"
+                      alt="black shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="black"
+                    data-price="280"
+                    data-main="images/card/black/image-7.webp"
+                  >
+                    <img
+                      src="images/card/black/image-7.webp"
+                      alt="black shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="black"
+                    data-price="280"
+                    data-main="images/card/black/image-8.webp"
+                  >
+                    <img
+                      src="images/card/black/image-8.webp"
+                      alt="black shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="black"
+                    data-price="280"
+                    data-main="images/card/black/image-9.webp"
+                  >
+                    <img
+                      src="images/card/black/image-9.webp"
+                      alt="black shoes"
+                      loading="lazy"
+                    />
+                  </div>
+
+                  <div
+                    class="swiper-slide"
+                    data-color="pink"
+                    data-price="280"
+                    data-main="images/card/pink/image-11.webp"
+                  >
+                    <img
+                      src="images/card/pink/image-11.webp"
+                      alt="pink shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="pink"
+                    data-price="280"
+                    data-main="images/card/pink/image-12.webp"
+                  >
+                    <img
+                      src="images/card/pink/image-12.webp"
+                      alt="pink shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="pink"
+                    data-price="280"
+                    data-main="images/card/pink/image-13.webp"
+                  >
+                    <img
+                      src="images/card/pink/image-13.webp"
+                      alt="pink shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="pink"
+                    data-price="280"
+                    data-main="images/card/pink/image-14.webp"
+                  >
+                    <img
+                      src="images/card/pink/image-14.webp"
+                      alt="pink shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="pink"
+                    data-price="280"
+                    data-main="images/card/pink/image-15.webp"
+                  >
+                    <img
+                      src="images/card/pink/image-15.webp"
+                      alt="pink shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="white"
+                    data-price="380"
+                    data-main="images/card/white/image-1.webp"
+                  >
+                    <img
+                      src="images/card/white/image-1.webp"
+                      alt="white shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="white"
+                    data-price="380"
+                    data-main="images/card/white/image-2.webp"
+                  >
+                    <img
+                      src="images/card/white/image-2.webp"
+                      alt="white shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="white"
+                    data-price="380"
+                    data-main="images/card/white/image-3.webp"
+                  >
+                    <img
+                      src="images/card/white/image-3.webp"
+                      alt="white shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="white"
+                    data-price="380"
+                    data-main="images/card/white/image-4.webp"
+                  >
+                    <img
+                      src="images/card/white/image-4.webp"
+                      alt="white shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div
+                    class="swiper-slide"
+                    data-color="white"
+                    data-price="380"
+                    data-main="images/card/white/image-5.webp"
+                  >
+                    <img
+                      src="images/card/white/image-5.webp"
+                      alt="white shoes"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper main">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/black/image-6.webp"
+                        alt="black shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/black/image-10.webp"
+                        alt="black shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/black/image-7.webp"
+                        alt="black shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/black/image-8.webp"
+                        alt="black shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/black/image-9.webp"
+                        alt="black shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/pink/image-11.webp"
+                        alt="pink shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/pink/image-12.webp"
+                        alt="pink shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/pink/image-13.webp"
+                        alt="pink shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/pink/image-14.webp"
+                        alt="pink shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/pink/image-15.webp"
+                        alt="pink shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/white/image-1.webp"
+                        alt="white shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/white/image-2.webp"
+                        alt="white shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/white/image-3.webp"
+                        alt="white shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/white/image-4.webp"
+                        alt="white shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="image-wrapper">
+                      <img
+                        src="images/card/white/image-5.webp"
+                        alt="white shoes"
+                        loading="lazy"
+                      />
+                      <span class="badge">Highly Rated</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-info">
+              <div class="card-info-heading">
+                <h2 class="card-info-title">Nike Air Max Plus</h2>
+                <p class="card-info-price">$280.00</p>
+              </div>
+
+              <div class="card-info-images">
+                <img
+                  src="images/card/black/image-6.webp"
+                  data-color="black"
+                  alt="black shoes"
+                  loading="lazy"
+                />
+                <img
+                  src="images/card/pink/image-11.webp"
+                  data-color="pink"
+                  class="active"
+                  alt="pink shoes"
+                  loading="lazy"
+                />
+                <img
+                  src="images/card/white/image-1.webp"
+                  data-color="white"
+                  alt="white shoes"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="card-tabs">
+                <p>Select Size:</p>
+                <ul class="tabs-list">
+                  <li class="tabs-item active">UK 5.5</li>
+                  <li class="tabs-item">UK 6 (EU 39)</li>
+                  <li class="tabs-item">UK 6 (EU 40)</li>
+                  <li class="tabs-item">UK 6.5</li>
+                  <li class="tabs-item">UK 7</li>
+                  <li class="tabs-item">UK 7.5</li>
+                </ul>
+              </div>
+              <button
+                class="add-btn dark-btn"
+                type="button"
+                aria-label="Add To Bag"
+              >
+                Add To Bag
+              </button>
+              <p class="text-info">
+                Let your attitude have the edge in your Nike Air Max Plus, a
+                Tuned Air experience that offers premium stability and
+                unbelievable cushioning.
+              </p>
+            </div>
+          </div>
+        </section>
+        <!-- NEED HELP? -->
+        <section class="section-help" id="help">
+          <h2 class="section-title">Need help?</h2>
+          <form class="help-form" id="help-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  name="name"
+                  id="name"
+                  placeholder="Enter name"
+                  autofocus
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="number">Number</label>
+                <input
+                  type="number"
+                  name="number"
+                  id="number"
+                  placeholder="Enter number"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-group full-width">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Enter email"
+                autofocus
+                required
+              />
+            </div>
+            <div class="form-group full-width">
+              <label for="message">Message</label>
+              <textarea
+                name="message"
+                id="message"
+                placeholder="Enter message"
+                minlength="10"
+                maxlength="20"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="help-btn dark-btn"
+              aria-label="Submit form"
+            >
+              Submit
+            </button>
+          </form>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer id="footer">
+        <div class="footer-nav-wrapper"></div>
+        <div class="footer-nav-details"></div>
+
+        <ul class="footer-list">
+          <li class="footer-list-item">
+            <p class="footer-text">© 2025 Stellar Soft</p>
+          </li>
+          <li class="footer-list-item">
+            <a class="footer-link" href="#" aria-label="Terms of Use"
+              >Terms of Use</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a class="footer-link" href="#" ria-label="Privacy & Cookie Policy"
+              >Privacy & Cookie Policy</a
+            >
+          </li>
+          <li class="footer-list-item">
+            <a
+              class="footer-link"
+              href="#"
+              aria-label="Privacy & Cookie Settings"
+              >Privacy & Cookie Settings</a
+            >
+          </li>
+        </ul>
+      </footer>
+
+      <!-- WELCOME MODAL  -->
+      <div class="modal-overlay" id="modal">
+        <div class="modal">
+          <button
+            class="close-btn"
+            id="closeModal"
+            aria-label="Close modal"
+            type="button"
+          >
+            <img
+              src="images/icons/close-icon.svg"
+              alt="Close icon"
+              loading="lazy"
+            />
+          </button>
+
+          <div class="modal-content">
+            <div class="left">
+              <div class="modal-heading">
+                <h1>Here’s $10 Off Your First Order!</h1>
+                <p>
+                  Join our newsletter and get a $10 discount code sent straight
+                  to your inbox. New customers only.
+                </p>
+              </div>
+              <div class="form">
+                <form id="emailForm" class="form-content">
+                  <label for="emails">Email</label>
+                  <input
+                    type="email"
+                    id="emails"
+                    placeholder="Enter email"
+                    autocomplete="email"
+                    required
+                  />
+                  <button
+                    type="submit"
+                    class="modal-btn dark-btn"
+                    aria-label="Send email"
+                  >
+                    Send
+                  </button>
+                </form>
+              </div>
+            </div>
+            <div class="right"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  </body>
+</html>
